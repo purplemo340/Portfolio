@@ -82,7 +82,7 @@ const projects=[
 
     },
     {
-        name:"Full-Stack React Blog(In Progress)",
+        name:"Full-Stack React Blog",
         img: 'web.png',
         link: "/wip/index.html",
         id: 11
