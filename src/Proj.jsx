@@ -14,21 +14,23 @@ function website(id){
     
 }
 function Proj(){
-    const id = useParams();
+    const id = useParams().id;
     return(
         <div>
             
-            <h1>{list[id.id - 1].name}</h1>
+            <h1>{list[id - 1].name}</h1>
             <div className='center'>
-            {pic(id.id - 1)}
+            {pic(id - 1)}
             </div>
             <div className='center'>
-                {website(id.id - 1)}
+                {website(id - 1)}
             
             </div>
-            <p>{list[id.id - 1].description}</p>
+            <div className='center'>
+            <p>{list[id - 1].description}</p>
+            </div>
             <ul>
-                {list[id.id - 1].bullets.map((bullet) => {
+                {list[id - 1].bullets.map((bullet) => {
                     return (
                         <li>
                             {bullet}
@@ -36,10 +38,11 @@ function Proj(){
                     )
                 })}
             </ul>
-            
-            <h1>Skills</h1>
+            {list[id-1].skills.length?
+            <h1>Skills</h1>:<br />
+            }
             <ul>
-                {list[id.id - 1].skills.map((skill) => {
+                {list[id - 1].skills.map((skill) => {
                     return (
                         <li>
                             {skill}
@@ -47,9 +50,10 @@ function Proj(){
                     )
                 })}
             </ul>
-            <h1>Possible Improvements</h1>
+            {list[id-1].skills.length?
+            <h1>Possible Improvements</h1>:<br />}
             <ul>
-                {list[id.id - 1].Improvements.map((improvement) => {
+                {list[id - 1].Improvements.map((improvement) => {
                     return (
                         <li>
                             {improvement}

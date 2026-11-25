@@ -1,9 +1,9 @@
-import projects from "./projects"
+
 const list = [
 
     {
         "id": 1,
-        "name": projects[0].name,
+        "name": "Handwriting Recognition",
         "description": "This project inspired me to learn more about machine learning principles. I enjoyed trying analyzing the data in order to get better results. For this project the goal was to capture images that would be able to accurately show the user the number that is displayed on a piece of paper. The system could do the following:",
         "bullets": [
             "Image Capturing: The system integrated a Raspberry Pi camera that was used to capture images on a piece of paper.",
@@ -23,7 +23,7 @@ const list = [
     },
     {
         "id": 2,
-        "name": projects[1].name,
+        "name": "Smart Parking Garage",
         "description": "One of the requirements for my degree program was completing a senior design project that combined everything that I learned in from the program throughout the years. For two semesters, I worked in a group of four individuals where we created a system that could be implemented into present-day parking garages. We realized  that modern day parking garages, especially college parking garages, needed an upgrade. With our system we tried to prevent drivers from going to a parking garage and not being able to find adequate parking when needed.",
         "bullets": ["Data Collection: Using a series of sensors, cameras, pir sensors, and rfid, the system was able to detect when a car entered/exited a garage to determine the amount of cars and if there was essential parking. The data was sent to a raspberry pi, which then sent the data to AWS.",
         "Database Management: Data sent to AWS was used to determine if users had authorization to use the garage. ",
@@ -42,7 +42,7 @@ const list = [
     },
     {
         "id": 3,
-        "name": projects[2].name,
+        "name": "Sleep Tracker",
         "description": "In a team of three, we developed a device aimed at monitoring a user's sleep patterns. Our approach involved monitoring the user's heart rate to determine if it fell below a specific threshold.",
         "bullets":[
             "Data Collection: We set up a Raspberry Pi as a continuous data publisher, sending information to the broker without interruption. ",
@@ -58,7 +58,7 @@ const list = [
     },
     {
         "id": 4,
-        "name": projects[3].name,
+        "name": "Blind Detection",
         "description": "This project is an Ultrasonic Sensor System endowed with the capability to scan a range of 180 degrees for the detection of obstacles. The core functionalities and features of this system encompass:",
         "bullets":["Continuous Range Detection: The system is equipped with an ultrasonic sensor that operates constantly to measure distances within its field of view.",
                 "Joystick Control: The scan angle of the ultrasonic sensor is manipulated by a joystick module. This joystick control mechanism enables users to finely adjust the scanning direction within the specified angular range.",
@@ -75,7 +75,7 @@ const list = [
     },
     {
         "id": 5,
-        "name": projects[4].name,
+        "name": "Personal Website",
         "description": "One of my favorite projects was building a personal website to showcase my work and skills. Not only do I have the chance to display my projects, but I also get to learn and develop my skills in regards to web development. This project also pushes me to analyze the projects that I have completed to improve my future work.",
         "bullets":[],
         "media": "website.png",
@@ -90,7 +90,7 @@ const list = [
     },
     {
         "id": 6,
-        "name": projects[5].name,
+        "name": "IMDB Movie Ratings",
         "description": "Recently, I watched someone online play a higher or lower game where they were given the choice of two movies and had to guess which one had the higher rating. I believed with the skills that I have,  I could make something similar, so I picked up the challenge. For this project, I mostly focused on web scraping. The result was a simple website that allows users to play the game and see the results.",
         "bullets":[],
         "media": "imdb.png",
@@ -125,7 +125,7 @@ const list = [
     }, */
     {
         "id": 7,
-        "name": projects[6].name,
+        "name": "Library Website",
         "bullets":[],
         "description": "This project uses SQL queries to access a database of books. Users can click on each book link to see book logs that I made. If they have read the book as well, they can comment on the post. Users can also sign up and log in to see there own library of books where they can also add books to the database and add their own book logs.",
         "media": "books.jpg",
@@ -158,7 +158,7 @@ const list = [
     }, */
     {
         "id": 8,
-        "name": projects[7].name,
+        "name": "Olympics Data Tracking",
         "description": "I have always loved the olympics growing up. Every four years I would be amazed by the athletes who prove hard work and dedication can lead to one achieving their dreams. I wanted to create a project that combines my love for the games and my love for coding while also learning new skills. This project involved the following: ",
         "bullets":["Web scraping using selenium: From the official Olympics website, I scraped data about the games and the medal count for each country. ",
             "Use pandas to clean and analyze the data.",
@@ -177,7 +177,7 @@ const list = [
             "Use Tableau to analyze the results of each game."
         ], 
         "Link": "https://olympics-iszt.onrender.com"
-    },
+    },/*
     {
         "id": 9,
         "name": projects[8].name,
@@ -194,7 +194,7 @@ const list = [
             "Add more functionalities, such as a recommendation system"
         ],
         "Link": "https://strays.onrender.com"
-    },
+    }, 
     {
         "id": 10,
         "name": projects[9].name,
@@ -212,7 +212,7 @@ const list = [
             "Update with actual images of the tarts that are sold.",
             "Test to see if payments can be processed"
         ]
-    }, 
+    }/* , 
     {
         "id": 11,
         "name": projects[10].name,
@@ -235,6 +235,43 @@ const list = [
             "Replacing the test posts with real posts."
         ],
         "Link":"https://mos-frontend-w7q5cgnjvq-ue.a.run.app/"
+    } */
+  /*  {
+        "id": 9,
+        "name": "Ecommerce Website",
+        "description": " In Progress",
+        "bullets":[
+        ],
+        "media": "",
+        "skills":[
+
+        ],
+        "Improvements":[
+        ], 
+        "Link": "https://olympics-iszt.onrender.com"
+    }, */
+    {
+        "id": 9,
+        "name": "Hurricane Data Dashboard",
+        "description": "Through this project, I wanted to highlight a significant"+
+        "period in my life when I experienced two major hurricanes back to back in 2017."+
+        " Inspired by these events, I used historical data to create different visualizations in Tableau of the major storms"+
+        "that occurred in that year in the Atlantic. The visualizations included information on the following:",
+        "bullets":["Hurricane Tracking Map: A geographic visualization"+
+            " that shows the paths of all of the hurricanes in the Atlantic in 2017. ",
+            "Category 5 Hurricane Path Comparison: A side-by-side comparison of the paths of two category five storms, Irma and Maria.",
+            "Wind Speed and Pressure Analysis: Comparison of of the wind strength and pressure of both storms each day which demonstrated intensity over time."
+        ],
+        "media": "hurricane.png",
+        "skills":[
+            "Tableau"
+
+        ],
+        "Improvements":[
+            "Expand the project by using a more extensive dataset that"+
+            "has mor information about each hurricane."
+        ], 
+        "Link": "https://public.tableau.com/app/profile/monae.edmead/viz/Storms_17947150429040/Hurricanesin2017Dashboard"
     }
 ]
 

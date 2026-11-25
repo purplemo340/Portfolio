@@ -67,25 +67,40 @@ const projects=[
         id: 8
 
     },
-    {
+    /*
+     {
         name:"Artist",
         img: 'strays.png',
         link: "/artist/index.html",
         id: 9
 
-    },
+    }, 
      {
         name:"Tart Website(On hold)",
         img: '',
         link: "/wip/index.html",
         id: 10
 
-    },
+    } ,
     {
         name:"Full-Stack React Blog(In Progress)",
         img: 'web.png',
         link: "/wip/index.html",
         id: 11
+
+    } */
+   {
+        name:"Ecommerce Website",
+        img: '',
+        link: "/smart_garage/index.html",
+        id: 8
+
+    },
+    {
+        name:"Hurricane Data Dashboard",
+        img: '',
+        link: "/smart_garage/index.html",
+        id: 8
 
     }
 ]

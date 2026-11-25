@@ -1,10 +1,7 @@
 import { useState } from 'react'
-import ReactDOM from "react-dom/client";
-
-
 import Project from '../Project'
 import Footer from '../Footer'
-import projects from '../projects'
+import list from '../list'
 import skills from '../skills'
 
 //function for slide of projects. Not in use???
@@ -21,7 +18,7 @@ function Projects() {
   }
   //display next project
   function nextProject(){
-	if(proj < projects.length -1 ){
+	if(proj < list.length -1 ){
 	setProj((proj)=> proj+1)
 	}
   }
@@ -34,10 +31,9 @@ function Projects() {
   
   function currentProject(current){
 	return <Project
-	name={projects[current].name}
-	img={projects[current].img}
-	link={projects[current].link}
-	id={projects[current].id}
+	name={list[current].name}
+	img={list[current].media}
+	id={list[current].id}
 	inc={nextProject}
 	dec={prevProject}
 	/>

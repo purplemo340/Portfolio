@@ -10,12 +10,12 @@ function Posts(){
             <div className='posts'>
                 {list.map((post) => {
                     return (
-                        <Post
+                        (post.id)? <Post
                             key={post.id}
                             title={post.name}
                             image={`images/${post.media}`}
                             link={`project/${post.id}`}
-                        />
+                        /> : <div></div>
                     )
                 }
                 )}
