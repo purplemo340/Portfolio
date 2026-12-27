@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import Project from '../Project'
-import Footer from '../Footer'
+import Project from './Project'
+import Footer from './Footer'
 import list from '../list'
 import skills from '../skills'
 

@@ -1,4 +1,4 @@
-import projects from "./projects" 
+import projects from "../projects" 
 
 function Header() {
     
@@ -6,27 +6,26 @@ function Header() {
     return (
        <div>
         
-		<div className="head">
-		<h1>Mo&apos;s Portfolio</h1>
+		<div className="header" >
 		<br/>
 	</div>
     <div className="navigation">
-    <nav className="navbar navbar-expand-lg  ">
-  <div className="container-fluid gray">
-    <a className="navbar-brand" href="#">Menu</a>
+    <nav className="navbar navbar-expand-lg" >
+  <div className="container-fluid" >
+    <a className="navbar-brand" style={{color:'#ede7ff'}}href="#">Menu</a>
     <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span className="navbar-toggler-icon"></span>
     </button>
     <div className="collapse navbar-collapse" id="navbarSupportedContent">
       <ul className="navbar-nav me-auto mb-2 mb-lg-0">
         <li className="nav-item">
-          <a className="nav-link active" aria-current="page" href="/">Home</a>
+          <a className="nav-link active" style={{color:'#ede7ff'}} aria-current="page" href="/">Home</a>
         </li>
         <li hidden className="nav-item">
           <a className="nav-link" href="/contact">Contact</a>
         </li>
         <li className="nav-item dropdown">
-          <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a className="nav-link dropdown-toggle" style={{color:'#ede7ff'}} href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Projects
           </a>
           <ul className="dropdown-menu">

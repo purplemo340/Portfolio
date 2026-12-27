@@ -1,6 +1,7 @@
 /* eslint-disable react/jsx-key */
-import list from './list.js';
+import list from '../list.js';
 import {useParams} from "react-router-dom";
+import Header from '../components/Header.jsx';
 
 function pic(id){
     if(list[id]!= undefined){
@@ -17,6 +18,7 @@ function Proj(){
     const id = useParams().id;
     return(
         <div>
+            < Header />
             
             <h1>{list[id - 1].name}</h1>
             <div className='center'>

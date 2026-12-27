@@ -6,20 +6,27 @@ function Intro(){
 
     return(
         <div className='intro'>
-            <div className='intro_text'>
-            <div className='grid_image center'>
-                <img className='profile' src="/images/profile_img.jpg"></img>
+            <section className="hero" aria-labelledby="hero-title">
+          <div className="sun" aria-hidden="true" />
+          <div className="floor" aria-hidden="true" />
+          <div className="hero-copy">
+            <h1 id="hero-title">HI, I&apos;M MONAE</h1>
+            <p>Programmer/Analyst building dashboards, and web apps.</p>
+            <div className="hero-actions">
+              <a className="btn" href="/projects">
+                View projects
+              </a>
+             
             </div>
+          </div>
+        </section>
+            <div className='intro_text'>
+            
             <div className='profile_list'>
-                <div className="center">
-                <p className='profile-info'>Thank you for visiting my portfolio. My name is Monae Edmead, a Computer 
-                    Engineering Graduate with a profound desire to learn new things. This site is a testament to this.
-                    I built this website while I learned React.js and I continue to document the projects that I 
-                    complete on my free time. Click on each link and image below to learn more! </p>
-                </div>
+                
                 <hr />
                 <Links />
-                <a href="https://drive.google.com/file/d/1NrRBrvJrww6ZiXQ7J1og8avFZSwLy0rh/view?usp=drive_link">link</a>
+                
                 
                 <hr></hr>
                 

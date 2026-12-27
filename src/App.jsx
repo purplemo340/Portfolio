@@ -7,12 +7,12 @@ import {
 } from "react-router-dom";
 
 import Projects from "./components/Projects.jsx";
-import Proj from "./Proj.jsx";
+import Proj from "./pages/Proj.jsx";
 import Intro from "./components/Intro.jsx";
-import Resume from "./Resume.jsx";
-import Posts from "./components/Posts.jsx";
-
-
+import Resume from "./pages/Resume.jsx";
+import Header from "./components/Header.jsx";
+import Project from "./components/Project.jsx";
+import ViewProjects from "./pages/ViewProjects.jsx";
 
 // Home Page Component
 const Home = () => {
@@ -20,12 +20,13 @@ const Home = () => {
 
     return (
         <div>
+            < Header />
             <Intro />
             <div className='profile-info'>
             <button hidden onClick={() =>
                  navigate("/choices")}>Click Me!</button>
                  </div>
-            <Posts />
+            <Project />
         </div>
     );
 };
@@ -46,13 +47,14 @@ function App() {
     
     
     return (
-        <div>
+        <div className="app">
+              
         <Router>
             
             {/*Implementing Routes for respective Path */}
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/Projects" element={<Projects />}/>
+                <Route path="/Projects" element={<ViewProjects />}/>
                 <Route path="Project/:id" element={<Proj />}/>  
                 <Route path="/choices" element={<Choices />}/>
                 <Route path="/resume" element={<Resume />} />
