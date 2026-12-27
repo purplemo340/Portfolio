@@ -1,5 +1,5 @@
-import links from "./links";
-import Link from "./Link.jsx";
+import links from "../links.js";
+import Link from "../Link.jsx";
 function Links(){
     return(
         <div className='links'>

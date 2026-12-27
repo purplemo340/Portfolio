@@ -1,4 +1,4 @@
-import Posts from './Posts.jsx';
+//import Posts from './Posts.jsx';
 //import postsInfo from "./postsInfo"
 //import projects from './projects';
 import Links  from './Links.jsx';
@@ -19,11 +19,13 @@ function Intro(){
                 </div>
                 <hr />
                 <Links />
+                <a href="https://drive.google.com/file/d/1NrRBrvJrww6ZiXQ7J1og8avFZSwLy0rh/view?usp=drive_link">link</a>
+                
                 <hr></hr>
                 
             </div>
         </div>
-            <Posts />
+            
         </div>
     )
 }

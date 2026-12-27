@@ -1,6 +1,6 @@
-import Post from "./Post";
+import Post from "../Post";
 //import postsInfo from "./postsInfo"
-import list from "./list";
+import list from "../list";
 function Posts(){
     return(
         <div>

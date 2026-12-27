@@ -8,8 +8,9 @@ import {
 
 import Projects from "./components/Projects.jsx";
 import Proj from "./Proj.jsx";
-import Intro from "./Intro.jsx";
-
+import Intro from "./components/Intro.jsx";
+import Resume from "./Resume.jsx";
+import Posts from "./components/Posts.jsx";
 
 
 
@@ -24,6 +25,7 @@ const Home = () => {
             <button hidden onClick={() =>
                  navigate("/choices")}>Click Me!</button>
                  </div>
+            <Posts />
         </div>
     );
 };
@@ -53,6 +55,7 @@ function App() {
                 <Route path="/Projects" element={<Projects />}/>
                 <Route path="Project/:id" element={<Proj />}/>  
                 <Route path="/choices" element={<Choices />}/>
+                <Route path="/resume" element={<Resume />} />
             </Routes>
         </Router>
         
