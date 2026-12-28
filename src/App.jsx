@@ -13,6 +13,7 @@ import Resume from "./pages/Resume.jsx";
 import Header from "./components/Header.jsx";
 import Project from "./components/Project.jsx";
 import ViewProjects from "./pages/ViewProjects.jsx";
+import Contact from "./pages/Contact.jsx";
 
 // Home Page Component
 const Home = () => {
@@ -58,6 +59,7 @@ function App() {
                 <Route path="Project/:id" element={<Proj />}/>  
                 <Route path="/choices" element={<Choices />}/>
                 <Route path="/resume" element={<Resume />} />
+                <Route path="/contact" element={<Contact />} />
             </Routes>
         </Router>
         

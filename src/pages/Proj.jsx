@@ -19,8 +19,10 @@ function Proj(){
     return(
         <div>
             < Header />
-            
-            <h1>{list[id - 1].name}</h1>
+            <div>
+                <div ></div>
+            <h1 >{list[id - 1].name}</h1>
+            </div>
             <div className='center'>
             {pic(id - 1)}
             </div>

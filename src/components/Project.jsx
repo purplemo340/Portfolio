@@ -1,12 +1,10 @@
-import React from "react";
 import {
-    BrowserRouter as Router,
     Link,
     
 } from "react-router-dom";
 import { useState } from 'react'
 import list from "../list";
-function Project(props) {
+function Project() {
     
   const [proj, setProj] = useState(0);
   function inc(){
@@ -29,7 +27,7 @@ function Project(props) {
         <button onClick={()=>{inc(proj)}}>&gt;</button>
         </div>
         <div className="center">
-		<button ><Link to={"/Project/"+list[proj].id}>{list[proj].name}</Link></button>
+		<button className="project-button"><Link className="project-link " to={"/Project/"+list[proj].id}>{list[proj].name}</Link></button>
         </div>
         
 	</div>
